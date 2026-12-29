@@ -8,7 +8,7 @@
 <meta name="description" content="Lingva La Luna – центар за странски јазици во Скопје. Курсеви по англиски, германски и француски јазик за деца, тинејџери и возрасни.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&family=Inter:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{
   --night:#3b1866; --night-2:#55288a; --ink:#2a1840; --muted:#6b5a80;
@@ -145,6 +145,13 @@ section{padding:88px 0}
 .addr b{display:block;font-size:.8rem;color:var(--moon);letter-spacing:.06em}
 
 footer{background:#24103f;color:rgba(255,255,255,.6);text-align:center;padding:26px 0;font-size:.9rem}
+.made{max-width:1120px;margin:24px auto 0;padding:0 20px}
+.made>div{display:flex;align-items:center;justify-content:flex-end;gap:12px;border-top:1px solid rgba(255,255,255,.15);padding-top:22px}
+.devs{display:inline-flex;align-items:center;gap:8px;color:#fff;font:800 21px/1 Inter,Manrope,sans-serif;letter-spacing:-.03em}
+.devs svg{width:23px;height:21px;fill:none;stroke-width:7}
+.devs i{font-style:normal;color:#f0642f}
+/* centred on narrower screens so the back-to-top button never covers it */
+@media (max-width:1260px){.made>div{justify-content:center}}
 
 @media (max-width:1000px){.langs{grid-template-columns:1fr}}
 @media (max-width:900px){
@@ -667,6 +674,10 @@ header.scrolled{box-shadow:0 8px 28px rgba(0,0,0,.28)}
 <footer>
   © <span id="year"></span> Lingva La Luna ·
   <span lang="mk">Центар за странски јазици, Скопје</span><span lang="en">Foreign language centre, Skopje</span>
+  <div class="made"><div>
+    <span><span lang="mk">Изработено од</span><span lang="en">Website by</span></span>
+    <span class="devs"><svg viewBox="0 0 38 34" aria-hidden="true"><path d="M3 3l13 14L3 31" stroke="currentColor"/><path d="M20 3l13 14-13 14" stroke="#f0642f"/></svg><span><i>2</i>devs</span></span>
+  </div></div>
 </footer>
 
 <script>
